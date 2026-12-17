@@ -1,0 +1,32 @@
+
+Preparador de maletas
+
+REQUISITOS
+-Tener instalado Java JDK
+-Se recomienda usar netbeans, ya que el proyecto incluye la estructura de un proyecto
+Java de Netbeans
+
+PASOS PARA EJECUTARLO
+
+1.Descomprimir la carpeta del proyecto
+2.Abrir apache netbeans
+3.Seleccionar el archivo y abrirlo
+4.Buscar y seleccionar la carpeta exacta
+5.Esperar a que cargue el proyecto
+6.Ejecutar el proyecto con el boton run
+
+ESTRUCTURA DEL CODIGO:
+Dentro de la carpeta src tenemos la estructura:
+-Main
+-Algoritmos
+-Objeto
+-Resultado
+
+FUNCIONAMIENTO
+Es un preparador de maletas que usa heuristicas para organizar la seleccion
+de objetos.
+
+IMPORTANTE:
+
+-Tener juntos los archivos y las carpetas del proyecto, sobretodo src y nbproject
+-Si netbeans indica que falta java, consigurar un JDK instalado desde las propiedades de la plataforma
